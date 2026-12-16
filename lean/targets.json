@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "9d3c934eefe399e280913c50af59adf564146abeb89a5515169bb996a40842b5",
-      "source": {
-        "revision": "989af1dfdf75e43b9a28cc153c4f589eebf9d1f7",
-        "path": "README.md",
-        "sha256": "153325d02bdfcc3d32ed82e1b8e9d929d796def43b5d636ec43307a0986eb137",
-        "authors": [
-          "Jiangdong Ai",
-          "Yongtang Shi",
-          "Raphael Yuster"
-        ],
-        "locator": "Section 4, Claim 2",
-        "prior_credit": "Ai, Shi and Yuster state the result and give its context in the cited edition."
-      },
       "reading": {
         "en": {
           "statement": "In the bipartite graph from the chosen pairs of suitable candidates in Section 4, every subset of left vertices has a neighborhood of at least its cardinality. A left vertex specifies either a branch vertex or an arc and one candidate at each endpoint.",
@@ -37,7 +23,45 @@
           "title": "有向细分图嵌入的 Hall 不等式",
           "value": "Hall 条件保证分支顶点和细分顶点可以分配到互异的锦标赛顶点。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The finite indexing retains zero-size families when the source permits them. Explicit positivity and size hypotheses apply where required by the source.",
+        "correspondence": {
+          "conclusion": "In the bipartite graph from the chosen pairs of suitable candidates in Section 4, every subset of left vertices has a neighborhood of at least its cardinality. A left vertex specifies either a branch vertex or an arc and one candidate at each endpoint.",
+          "correspondence": "The closed declaration at the cited Lean fragment binds each finite domain and then states the displayed conclusion. Finite sums give the weights of sets, and neighborhood predicates are computed from the tournament relation.",
+          "definitions": "Finite sums give the weights of sets, and neighborhood predicates are computed from the tournament relation.",
+          "hypotheses": "Vertex sets are finite, and weights and capacities are real-valued. The ordered tournament, capacity, and candidate conditions are those stated at the cited locator.",
+          "reviewer": "site-review-usKSlmS4OGaFqaZ6CRixYsHy8wnpgzcIvIIlRFp0XvU",
+          "scope": "The fixed preprint gives the argument in Section 4, proof of Claim 2.",
+          "source_statement": "In the bipartite graph from the chosen pairs of suitable candidates in Section 4, every subset of left vertices has a neighborhood of at least its cardinality. A left vertex specifies either a branch vertex or an arc and one candidate at each endpoint."
+        },
+        "dependencies": "Lean finite index types and the pinned Mathlib components named in the file.",
+        "domains": "Vertex sets are finite, and weights and capacities are real-valued. The ordered tournament, capacity, and candidate conditions are those stated at the cited locator.",
+        "evidence": {
+          "audit_sha256": "4dd3acb1154fefd8c28a2abee44f46e16a86ea374a561463af96642755b9b659",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b60855c988438d5396cbdaac211aa4e159fd7cddee79e80c7fd6d86f79b64614"
+        },
+        "nonvacuity": "The declaration ranges over the specified finite objects and any compatible data satisfying the numerical hypotheses.",
+        "preparer": "site-publication-989af1dfdf75e43b9a28cc153c4f589eebf9d1f7",
+        "reviewer": "site-review-usKSlmS4OGaFqaZ6CRixYsHy8wnpgzcIvIIlRFp0XvU",
+        "source_sha256": "153325d02bdfcc3d32ed82e1b8e9d929d796def43b5d636ec43307a0986eb137",
+        "target_digest": "9d3c934eefe399e280913c50af59adf564146abeb89a5515169bb996a40842b5"
+      },
+      "source": {
+        "authors": [
+          "Jiangdong Ai",
+          "Yongtang Shi",
+          "Raphael Yuster"
+        ],
+        "locator": "Section 4, Claim 2",
+        "path": "README.md",
+        "prior_credit": "Ai, Shi and Yuster state the result and give its context in the cited edition.",
+        "revision": "989af1dfdf75e43b9a28cc153c4f589eebf9d1f7",
+        "sha256": "153325d02bdfcc3d32ed82e1b8e9d929d796def43b5d636ec43307a0986eb137"
+      },
+      "state": "ready",
+      "target_digest": "9d3c934eefe399e280913c50af59adf564146abeb89a5515169bb996a40842b5"
     }
   }
 }
