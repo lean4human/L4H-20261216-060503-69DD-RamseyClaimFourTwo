@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-060503-69DD-RamseyClaimFourTwo",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "9d3c934eefe399e280913c50af59adf564146abeb89a5515169bb996a40842b5",
+      "source": {
+        "revision": "989af1dfdf75e43b9a28cc153c4f589eebf9d1f7",
+        "path": "README.md",
+        "sha256": "153325d02bdfcc3d32ed82e1b8e9d929d796def43b5d636ec43307a0986eb137",
+        "authors": [
+          "Jiangdong Ai",
+          "Yongtang Shi",
+          "Raphael Yuster"
+        ],
+        "locator": "Section 4, Claim 2",
+        "prior_credit": "Ai, Shi and Yuster state the result and give its context in the cited edition."
+      },
+      "reading": {
+        "en": {
+          "statement": "In the bipartite graph from the chosen pairs of suitable candidates in Section 4, every subset of left vertices has a neighborhood of at least its cardinality. A left vertex specifies either a branch vertex or an arc and one candidate at each endpoint.",
+          "title": "Hall's inequality for the oriented subdivision embedding",
+          "value": "Hall's condition enables the branch and subdivision vertices to be assigned distinct tournament vertices."
+        },
+        "zh": {
+          "statement": "在第四节由所选合适候选点对构造的二部图中，任意左部顶点子集的邻域大小至少为该子集的基数。每个左部顶点对应一个分支顶点，或对应一条弧及其两端各一个候选点。",
+          "title": "有向细分图嵌入的 Hall 不等式",
+          "value": "Hall 条件保证分支顶点和细分顶点可以分配到互异的锦标赛顶点。"
+        }
+      }
+    }
+  }
 }
