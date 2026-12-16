@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "左部空集时两边均零，平行弧保持不同标签。",
+      "clause": "full-claim",
+      "conclusion": "邻域为至少与一个所选左点相邻的点集，基数下界方向正确。",
+      "definitions": "和类型区分分支与弧端三元组，筛选保证两端候选落在正确集合。",
+      "dependencies": "筛选有限集去重，二步路以存在中间顶点定义邻接。",
+      "hypotheses": "每对两点、对间不交、同一容量和合格不等式足以完成原计数。",
+      "nonvacuity": "一个原顶点零弧，二十四点均匀分布满足容量，唯一分支左点有两个邻居。",
+      "quantifiers": "给定整族合格候选后，遍历左部所有子集。",
+      "scope_and_credit": "Ai、Shi、Yuster 第四节第二项断言。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b60855c988438d5396cbdaac211aa4e159fd7cddee79e80c7fd6d86f79b64614",
+  "repository": "lean4human/L4H-20261216-060503-69DD-RamseyClaimFourTwo",
+  "reviewer_operation": "site-review-usKSlmS4OGaFqaZ6CRixYsHy8wnpgzcIvIIlRFp0XvU",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "第 10 页第二项断言以成对候选控制分支需求，以加权容量控制其余需求，分别至多占邻域的一半。 本条证明霍尔条件本身，不能从假定该条件的匹配定理直接取得。",
+  "source_digest": "153325d02bdfcc3d32ed82e1b8e9d929d796def43b5d636ec43307a0986eb137",
+  "target_id": "proposition"
+}
